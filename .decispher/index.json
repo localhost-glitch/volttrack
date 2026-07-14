@@ -1,0 +1,36 @@
+{
+  "schema": "decispher-context-map/v1",
+  "generatedAt": "2026-07-14T08:42:58.739Z",
+  "project": {
+    "id": "8c083d53-6f3b-4704-8f8a-92676f607833",
+    "name": "grok"
+  },
+  "company": {
+    "id": "f3449ecc-f11a-46a5-97a6-f90ba39aa8d6"
+  },
+  "spine": [],
+  "topics": [],
+  "mcp": {
+    "endpoint": null,
+    "tools": [
+      "decispher.check_intent",
+      "decispher.get_constraints",
+      "decispher.check_conventions",
+      "decispher.get_context_for_file",
+      "decispher.get_context_for_topic",
+      "decispher.list_topics",
+      "decispher.search_decisions",
+      "decispher.get_decision",
+      "decispher.ask_knowledge_base",
+      "decispher.capture_decision",
+      "decispher.update_context_metadata",
+      "decispher.store_read",
+      "decispher.store_write",
+      "decispher.session_record",
+      "decispher.store_link",
+      "decispher.store_list",
+      "decispher.copy_chat",
+      "decispher.paste_chat"
+    ]
+  }
+}
