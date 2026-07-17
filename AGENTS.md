@@ -24,7 +24,9 @@ constraints. Skipping it risks violating active rules.
 
 ## Always apply
 
-_No always-apply rules yet — fetch via MCP when working on a topic._
+- **Bill status lifecycle and payment auto-status** (CRITICAL) — BillStatus is draft | pending | paid | overdue | partial. Adding a payment recomputes bill status: totalPaid >= amount-0.01 → paid; totalPaid > 0 → partial; else keep prior. Effective display status uses getEffectiveStatus which also…
+- **Client-only localStorage persistence with seed data** (CRITICAL) — VoltTrack persists all app state in browser localStorage under key 'volttrack-data-v1'. There is no backend API. First load seeds demo meters/bills/payments/usage via createSeedData(); corrupt JSON falls back to seed. Export/import and…
+- **No server mutations — do not introduce backend without decision** (CRITICAL) — Do not add Express/Next API routes or databases for core CRUD unless a new explicit decision supersedes localStorage architecture. Features that need server (auth, multi-user sync) must be designed first.
 
 ## When working on a topic
 
