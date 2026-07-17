@@ -1,6 +1,6 @@
 {
   "schema": "decispher-context-map/v1",
-  "generatedAt": "2026-07-14T08:42:58.739Z",
+  "generatedAt": "2026-07-17T03:50:02.640Z",
   "project": {
     "id": "8c083d53-6f3b-4704-8f8a-92676f607833",
     "name": "grok"
@@ -8,7 +8,23 @@
   "company": {
     "id": "f3449ecc-f11a-46a5-97a6-f90ba39aa8d6"
   },
-  "spine": [],
+  "spine": [
+    {
+      "id": "aa44502b-cd7d-45a9-a971-86b99a635013",
+      "title": "Bill status lifecycle and payment auto-status",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "76bd18a4-1221-4a1a-8b0d-5337bdec837d",
+      "title": "Client-only localStorage persistence with seed data",
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "9c77480a-363e-4020-81bf-8615784e4ab7",
+      "title": "No server mutations — do not introduce backend without decision",
+      "severity": "CRITICAL"
+    }
+  ],
   "topics": [],
   "mcp": {
     "endpoint": null,

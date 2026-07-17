@@ -1,24 +1,24 @@
 {
   "$schema": "https://decispher.com/schemas/context-rules/v1.json",
   "specVersion": "2.0.0",
-  "generatedAt": "2026-07-14T08:42:58.739Z",
+  "generatedAt": "2026-07-17T03:50:02.640Z",
   "companyId": "f3449ecc-f11a-46a5-97a6-f90ba39aa8d6",
   "projectId": "8c083d53-6f3b-4704-8f8a-92676f607833",
   "meta": {
-    "totalRules": 0,
+    "totalRules": 5,
     "rulesByType": {
-      "decision": 0,
-      "convention": 0,
-      "constraint": 0,
+      "decision": 3,
+      "convention": 1,
+      "constraint": 1,
       "rationale": 0,
       "ownership": 0,
       "history": 0,
       "plan": 0
     },
     "rulesBySeverity": {
-      "CRITICAL": 0,
-      "HIGH": 0,
-      "MEDIUM": 0,
+      "CRITICAL": 3,
+      "HIGH": 1,
+      "MEDIUM": 1,
       "LOW": 0
     },
     "generator": "decispher-context-map@1.0.0"
@@ -31,5 +31,108 @@
       "listTopics": "decispher.list_topics()"
     }
   },
-  "rules": []
+  "rules": [
+    {
+      "id": "aa44502b-cd7d-45a9-a971-86b99a635013",
+      "type": "decision",
+      "title": "Bill status lifecycle and payment auto-status",
+      "severity": "CRITICAL",
+      "status": "active",
+      "affectedFiles": [
+        "src/types/index.ts",
+        "src/context/AppContext.tsx",
+        "src/lib/utils.ts",
+        "src/pages/Bills.tsx",
+        "src/pages/Payments.tsx",
+        "src/pages/Dashboard.tsx"
+      ],
+      "tags": [
+        "bills",
+        "payments",
+        "status",
+        "rationale"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"aa44502b-cd7d-45a9-a971-86b99a635013\" })"
+    },
+    {
+      "id": "76bd18a4-1221-4a1a-8b0d-5337bdec837d",
+      "type": "decision",
+      "title": "Client-only localStorage persistence with seed data",
+      "severity": "CRITICAL",
+      "status": "active",
+      "affectedFiles": [
+        "src/lib/storage.ts",
+        "src/lib/seed.ts",
+        "src/context/AppContext.tsx",
+        "src/pages/Settings.tsx"
+      ],
+      "tags": [
+        "persistence",
+        "localStorage",
+        "architecture"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"76bd18a4-1221-4a1a-8b0d-5337bdec837d\" })"
+    },
+    {
+      "id": "9c77480a-363e-4020-81bf-8615784e4ab7",
+      "type": "constraint",
+      "title": "No server mutations — do not introduce backend without decision",
+      "severity": "CRITICAL",
+      "status": "active",
+      "affectedFiles": [
+        "src/lib/storage.ts",
+        "README.md"
+      ],
+      "tags": [
+        "architecture",
+        "constraint"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"9c77480a-363e-4020-81bf-8615784e4ab7\" })"
+    },
+    {
+      "id": "d6ba2c95-3453-4f1f-9000-c8ec765f19b5",
+      "type": "decision",
+      "title": "Payment methods and cascading deletes",
+      "severity": "HIGH",
+      "status": "active",
+      "affectedFiles": [
+        "src/types/index.ts",
+        "src/context/AppContext.tsx",
+        "src/pages/Payments.tsx"
+      ],
+      "tags": [
+        "payments"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"d6ba2c95-3453-4f1f-9000-c8ec765f19b5\" })"
+    },
+    {
+      "id": "f54803e1-5720-4268-a066-3f42f1e71df8",
+      "type": "convention",
+      "title": "UI stack: React 19, Vite, Tailwind v4, Framer Motion, Recharts, React Router",
+      "severity": "MEDIUM",
+      "status": "active",
+      "affectedFiles": [
+        "src/App.tsx",
+        "src/pages/Landing.tsx",
+        "src/components/ui/",
+        "package.json"
+      ],
+      "tags": [
+        "ui",
+        "stack",
+        "routing"
+      ],
+      "supersededBy": null,
+      "enforcement": null,
+      "mcpFetch": "decispher.get_decision({ decisionId: \"f54803e1-5720-4268-a066-3f42f1e71df8\" })"
+    }
+  ]
 }
