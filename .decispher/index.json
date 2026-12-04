@@ -1,6 +1,6 @@
 {
   "schema": "decispher-context-map/v1",
-  "generatedAt": "2026-07-17T03:50:02.640Z",
+  "generatedAt": "2026-12-04T14:59:54.566Z",
   "project": {
     "id": "8c083d53-6f3b-4704-8f8a-92676f607833",
     "name": "grok"
@@ -37,6 +37,7 @@
       "decispher.list_topics",
       "decispher.search_decisions",
       "decispher.get_decision",
+      "decispher.get_related_context",
       "decispher.ask_knowledge_base",
       "decispher.capture_decision",
       "decispher.update_context_metadata",
@@ -45,8 +46,11 @@
       "decispher.session_record",
       "decispher.store_link",
       "decispher.store_list",
+      "decispher.remember",
+      "decispher.get_memory",
       "decispher.copy_chat",
-      "decispher.paste_chat"
+      "decispher.paste_chat",
+      "decispher.list_clips"
     ]
   }
 }
