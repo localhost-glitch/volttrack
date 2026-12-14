@@ -1,6 +1,6 @@
 {
   "schema": "decispher-context-map/v1",
-  "generatedAt": "2026-12-04T14:59:54.566Z",
+  "generatedAt": "2026-12-14T04:32:38.668Z",
   "project": {
     "id": "8c083d53-6f3b-4704-8f8a-92676f607833",
     "name": "grok"
@@ -25,7 +25,52 @@
       "severity": "CRITICAL"
     }
   ],
-  "topics": [],
+  "topics": [
+    {
+      "id": "dynamic-03f65bb8-aaa6-40e4-ac85-b0e43ce6c815",
+      "label": "Frontend UI Architecture",
+      "description": "Frameworks, tools, and UI libraries selected for building the single-page web application.",
+      "unitCount": 1,
+      "spineUnitCount": 0,
+      "expansionUnitCount": 1,
+      "tokensInStub": 0,
+      "stubPath": ".decispher/topics/dynamic-03f65bb8-aaa6-40e4-ac85-b0e43ce6c815.md",
+      "mcpTool": "decispher.get_context_for_topic"
+    },
+    {
+      "id": "dynamic-1e7d535f-e51f-4fe9-b78e-75f30fdbf64c",
+      "label": "Client-Only Persistence",
+      "description": "Storing application state entirely within browser local storage using fallback seed data without requiring a backend API.",
+      "unitCount": 2,
+      "spineUnitCount": 2,
+      "expansionUnitCount": 0,
+      "tokensInStub": 149,
+      "stubPath": ".decispher/topics/dynamic-1e7d535f-e51f-4fe9-b78e-75f30fdbf64c.md",
+      "mcpTool": "decispher.get_context_for_topic"
+    },
+    {
+      "id": "dynamic-9f85a1f0-05f4-4f6c-8e89-f21df03ed8e1",
+      "label": "Bill Status Lifecycle and Overdue Derivation",
+      "description": "Rules for computing bill statuses upon payment addition and deriving overdue status at read-time.",
+      "unitCount": 2,
+      "spineUnitCount": 1,
+      "expansionUnitCount": 1,
+      "tokensInStub": 87,
+      "stubPath": ".decispher/topics/dynamic-9f85a1f0-05f4-4f6c-8e89-f21df03ed8e1.md",
+      "mcpTool": "decispher.get_context_for_topic"
+    },
+    {
+      "id": "dynamic-fe5e570d-6782-45ff-bf11-6d0e4bdaaeae",
+      "label": "Frontend Directory Structure",
+      "description": "Standard locations for shared UI components, utility functions, and routing paths within the web codebase.",
+      "unitCount": 1,
+      "spineUnitCount": 0,
+      "expansionUnitCount": 1,
+      "tokensInStub": 0,
+      "stubPath": ".decispher/topics/dynamic-fe5e570d-6782-45ff-bf11-6d0e4bdaaeae.md",
+      "mcpTool": "decispher.get_context_for_topic"
+    }
+  ],
   "mcp": {
     "endpoint": null,
     "tools": [
