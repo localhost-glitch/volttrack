@@ -30,7 +30,12 @@ constraints. Skipping it risks violating active rules.
 
 ## When working on a topic
 
-_No topics yet — call `decispher.list_topics()` to discover at runtime._
+Fetch the full topic context before writing code:
+
+- **dynamic-03f65bb8-aaa6-40e4-ac85-b0e43ce6c815** (Frontend UI Architecture) → `decispher.get_context_for_topic({ topic: "dynamic-03f65bb8-aaa6-40e4-ac85-b0e43ce6c815" })`
+- **dynamic-1e7d535f-e51f-4fe9-b78e-75f30fdbf64c** (Client-Only Persistence) → `decispher.get_context_for_topic({ topic: "dynamic-1e7d535f-e51f-4fe9-b78e-75f30fdbf64c" })`
+- **dynamic-9f85a1f0-05f4-4f6c-8e89-f21df03ed8e1** (Bill Status Lifecycle and Overdue Derivation) → `decispher.get_context_for_topic({ topic: "dynamic-9f85a1f0-05f4-4f6c-8e89-f21df03ed8e1" })`
+- **dynamic-fe5e570d-6782-45ff-bf11-6d0e4bdaaeae** (Frontend Directory Structure) → `decispher.get_context_for_topic({ topic: "dynamic-fe5e570d-6782-45ff-bf11-6d0e4bdaaeae" })`
 
 ## Decispher MCP tools
 

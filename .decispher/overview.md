@@ -10,9 +10,17 @@ These are CRITICAL invariants. Every AI agent loading this project should treat 
 - **Client-only localStorage persistence with seed data** — VoltTrack persists all app state in browser localStorage under key 'volttrack-data-v1'. There is no backend API. First load seeds demo meters/bills/payments/usage via createSeedData(); corrupt JSON falls back to seed. Export/import and…
 - **No server mutations — do not introduce backend without decision** — Do not add Express/Next API routes or databases for core CRUD unless a new explicit decision supersedes localStorage architecture. Features that need server (auth, multi-user sync) must be designed first.
 
-## Topics
+## Topics (load on demand)
 
-_No topics with active units yet._
+**Local stubs:** `.decispher/topics/<topic>.md` — spine inline, unit ID list.
+**MCP tools:** `decispher.list_topics()` · `decispher.get_context_for_topic({ topic })` · `decispher.get_decision({ decisionId })` · `decispher.search_decisions({ query })` · `decispher.check_intent({ description })`
+
+| Topic | Label | Units |
+|-------|-------|------:|
+| `dynamic-03f65bb8-aaa6-40e4-ac85-b0e43ce6c815` | Frontend UI Architecture | 1 |
+| `dynamic-1e7d535f-e51f-4fe9-b78e-75f30fdbf64c` | Client-Only Persistence | 2 |
+| `dynamic-9f85a1f0-05f4-4f6c-8e89-f21df03ed8e1` | Bill Status Lifecycle and Overdue Derivation | 2 |
+| `dynamic-fe5e570d-6782-45ff-bf11-6d0e4bdaaeae` | Frontend Directory Structure | 1 |
 
 ## Recent changes
 
@@ -27,5 +35,3 @@ _No topics with active units yet._
 Call `decispher.list_topics()` for the live topic list (may differ from this file if new topics were added since the last sync).
 
 Call `decispher.search_decisions({ query: "your question" })` to search across all context.
-
-**5 units not yet assigned to a topic** — see `.decispher/unmapped-context.md`.
